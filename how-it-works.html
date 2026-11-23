@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>How Gusk AI works</title>
-<meta name="description" content="How Gusk AI works, step by step: signing in, downloading mail, bundles, cleaning up, undo and signing out.">
+<meta name="description" content="How Gusk AI works, step by step: signing in, getting your mail and keeping it in sync, bundles, reading, cleaning up, undo and removing an account.">
 <meta property="og:title" content="How Gusk AI works"><meta property="og:description" content="How Gusk AI works, step by step."><meta property="og:image" content="https://ngogulanathan.github.io/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#fbfbfc" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0c0d10" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="logo.png"><link rel="apple-touch-icon" href="logo.png">
@@ -57,8 +57,8 @@ flowchart TD
     d1_A(["fa:fa-mobile-screen <b>Open Gusk AI</b>"]) --> d1_B{"fa:fa-user-check Is an account<br/>signed in?"}
     d1_B -- Yes --> d1_Z(["fa:fa-inbox <b>Your inbox</b>"])
     d1_B -- No --> d1_C["fa:fa-right-to-bracket <b>Sign-in screen</b>"]
-    d1_C --> d1_D["fa:fa-envelope Pick your mail service<br/>Gmail, iCloud, Yahoo, Zoho, IMAP"]
-    d1_D --> d1_E["fa:fa-key Enter your email and an <b>app password</b>"]
+    d1_C --> d1_D["fa:fa-envelope Enter your <b>email address</b><br/>the mail service is picked from it"]
+    d1_D --> d1_E["fa:fa-key Paste an <b>app password</b><br/>Show it to check, then Connect"]
     d1_E --> d1_F{"fa:fa-server Accepted by your<br/>mail service?"}
     d1_F -- No --> d1_E
     d1_F -- Yes --> d1_H["fa:fa-lock Saved in the <b>Keychain</b><br/>on this device"]
@@ -67,6 +67,8 @@ flowchart TD
 <ul>
 <li>An <b>app password</b> is a separate password your mail service creates for one app. Your main password is never used, and you can revoke the app password at any time.</li>
 <li>Gusk AI has no accounts of its own, so there's nothing to create. Signing in connects the app directly to your mail service.</li>
+<li>Tap <b>Show</b> beside the password to check what you pasted. It's hidden again whenever you come back to the screen.</li>
+<li>New to Gusk? A short tour shows the main ideas after your first account connects, and you can take it again from Settings › About.</li>
 </ul>
 </section>
 
@@ -83,6 +85,9 @@ flowchart TD
 <ul>
 <li>Your mail goes directly between this device and your mail service. It's never copied to a Gusk AI server, because there isn't one.</li>
 <li>Email you write is sent through your mail service over SMTP with TLS.</li>
+<li><b>Connection Doctor</b> (Settings, or the Gusk menu on Mac) shows each account's sign-in, connection, incoming and outgoing mail, and how many emails are on the server and on your device.</li>
+<li>If the two counts stay different for a while (not just during a sync or a first download), Gusk offers to <b>troubleshoot</b>. With your OK it checks the connection, recent errors and the sync position, and counts both sides again. It only reads.</li>
+<li>If something needs fixing, <b>Fix Sync</b> reads the account again, keeping your mail on the device until it finishes. Only if the counts still differ does it clear that account's copy on this device and download it again. It asks first, and nothing is deleted at your mail service.</li>
 </ul>
 </section>
 
@@ -117,6 +122,8 @@ flowchart TD
 <ul>
 <li><b>Ask Gusk</b> runs on your device, with Apple Intelligence where it's available and built-in rules elsewhere. Your mail isn't sent to an AI cloud.</li>
 <li><b>Pictures from the web in emails</b> and <b>sender logos</b> are off by default. You can turn them on in Settings › Privacy &amp; Security.</li>
+<li><b>Photos</b> attached to an email open as a gallery: Previous and Next, swipe on iPhone and iPad, or the arrow keys. Other files open in the app that reads them, and a file you've opened before opens instantly, with no second download.</li>
+<li><b>Dates</b> read at a glance: the time for today's mail, the weekday for the rest of this week, and the date for anything older. The full date and time is in each email and read out by VoiceOver.</li>
 </ul>
 </section>
 
