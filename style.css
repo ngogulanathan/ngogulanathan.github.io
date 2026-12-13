@@ -135,3 +135,7 @@ figcaption b{display:block;color:var(--ink);font-size:15.5px;margin-bottom:2px}
 /* Pricing: three plans side by side, stacked on narrow screens. */
 .grid.three{grid-template-columns:repeat(3,1fr)}
 @media (max-width:860px){.grid.three{grid-template-columns:1fr}}
+.store-badges{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;align-items:center}
+.store-badges a{display:block;line-height:0;transition:transform .15s ease}
+.store-badges a:hover{transform:translateY(-1px)}
+.store-badges img{height:48px;width:auto}

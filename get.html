@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Get Gusk AI</title>
+<meta name="description" content="Gusk AI cleans up a messy inbox fast. Get it for Android, iPhone, iPad and Mac.">
+<meta property="og:title" content="Gusk AI: a calmer inbox">
+<meta property="og:description" content="Cleans up a messy inbox fast. Android, iPhone, iPad and Mac.">
+<meta property="og:image" content="https://ngogulanathan.github.io/og-share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://ngogulanathan.github.io/get"><meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4efe5">
+<link rel="icon" href="logo.png"><link rel="apple-touch-icon" href="logo.png">
+<script>
+(function () {
+  var PLAY = "https://play.google.com/store/apps/details?id=email.winnow.android";
+  var IOS = "https://apps.apple.com/app/id6816583251";
+  var MAC = "https://apps.apple.com/app/id6819083579";
+  if (/[?&]all\b/.test(location.search)) return; // ?all shows every store
+  var ua = navigator.userAgent || "";
+  var touchMac = /Macintosh/.test(ua) && navigator.maxTouchPoints > 1; // iPadOS reports itself as a Mac
+  var target = null;
+  if (/Android/i.test(ua)) target = PLAY;
+  else if (/iPhone|iPad|iPod/.test(ua) || touchMac) target = IOS;
+  else if (/Macintosh/.test(ua)) target = MAC;
+  if (target) { document.documentElement.className = "going"; location.replace(target); }
+})();
+</script>
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Inter,sans-serif;color:#18181a;background:radial-gradient(120% 80% at 50% 0%,#faf7f0 0%,#f2ede3 60%,#e9e3d8 100%);display:flex;align-items:center;justify-content:center;padding:32px 20px;-webkit-font-smoothing:antialiased}
+main{max-width:520px;width:100%;text-align:center}
+.icon{width:96px;height:96px;border-radius:22px;box-shadow:0 18px 40px -18px rgba(40,30,10,.45)}
+h1{font-size:44px;font-weight:700;letter-spacing:-.02em;margin-top:22px}
+p.lede{font-size:19px;color:#4a463f;margin-top:10px;line-height:1.45}
+.going-note{display:none;font-size:15px;color:#6e685f;margin-top:26px}
+.going .going-note{display:block}
+.stores{display:flex;flex-direction:column;align-items:center;gap:14px;margin-top:34px}
+.stores a{display:block;line-height:0;border-radius:10px;transition:transform .15s ease}
+.stores a:hover{transform:translateY(-1px)}
+.stores img{height:56px;width:auto}
+.note{font-size:13px;color:#8a8379;margin-top:30px;line-height:1.5}
+.note a{color:inherit}
+</style></head>
+<body>
+<main>
+<img class="icon" src="logo.png" alt="Gusk AI app icon">
+<h1>Gusk AI</h1>
+<p class="lede">A calmer inbox. Sweep a whole sender's mail in one swipe.</p>
+<p class="going-note">Opening your app store…</p>
+<div class="stores">
+<a href="https://play.google.com/store/apps/details?id=email.winnow.android"><img src="badges/google-play.png" alt="Get it on Google Play"></a>
+<a href="https://apps.apple.com/app/id6816583251"><img src="badges/app-store.svg" alt="Download on the App Store"></a>
+<a href="https://apps.apple.com/app/id6819083579"><img src="badges/mac-app-store.svg" alt="Download on the Mac App Store"></a>
+</div>
+<p class="note">Free on Android, iPhone and iPad, with an optional Pro upgrade. The Mac version is a one-time purchase.<br><a href="index.html">More about Gusk AI</a></p>
+</main>
+</body></html>
